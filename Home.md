@@ -12,6 +12,6 @@ This repo contains the code for the downstream Lambda the receives the SNS messa
 
 ### test sending an APNS push notification
 you need 3 pieces of information:
-* the device token: goes in this lambda in the push.ts file in the `recipient.token` property. Get this token from ?
+* the device token: goes in this lambda in the push.ts file in the `recipient.token` property. This token comes from the APNS and is a combination of the device and app running on the device.
 * bundle ID
 * and a p12 certificate
